@@ -1,7 +1,7 @@
 
 # MorusCom+Bootloader+UserApp开发历程
 
-##版权所有
+## 版权所有
 >&emsp;&emsp; 本项目所有权归木卫智能科技（深圳）有限公司。
 
 ## 项目需求
